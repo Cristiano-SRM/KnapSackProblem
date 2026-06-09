@@ -1,0 +1,102 @@
+# Projetos municipais - 100 entradas
+# Formato: nome; custo (R$ milhões); retorno social (pontos)
+Reforma de escola 1; 4; 1
+Posto de saúde 2; 9; 8
+Ciclovia 3; 8; 5
+Hospital regional 4; 4; 22
+Praça pública 5; 18; 3
+Rede de saneamento 6; 19; 14
+Biblioteca 7; 2; 1
+Pavimentação de rua 8; 3; 7
+Centro cultural 9; 8; 17
+Parque ecológico 10; 20; 1
+UPA 11; 18; 7
+Creche municipal 12; 18; 14
+Iluminação pública 13; 8; 15
+Ponte 14; 19; 9
+Viaduto 15; 1; 25
+Terminal de ônibus 16; 6; 23
+Ginásio esportivo 17; 14; 11
+Pista de skate 18; 9; 5
+Horta comunitária 19; 7; 25
+Abrigo municipal 20; 11; 4
+Escola técnica 21; 3; 13
+Centro de triagem 22; 4; 12
+Reforma de calçadas 23; 12; 20
+Cineteca 24; 9; 26
+Museu histórico 25; 2; 24
+Laboratório público 26; 15; 18
+Sede administrativa 27; 4; 30
+Aterro sanitário 28; 13; 3
+Estação de metrô 29; 18; 10
+Corredor de ônibus 30; 20; 29
+Rede elétrica 31; 12; 19
+Subestação 32; 7; 23
+Central de água 33; 3; 2
+Estação de tratamento 34; 8; 25
+Telecentro 35; 10; 3
+Quadra poliesportiva 36; 8; 28
+Parque infantil 37; 4; 13
+Feira livre coberta 38; 9; 15
+Mercado popular 39; 12; 6
+Centro de saúde 40; 12; 12
+Reforma de escola 41; 7; 22
+Posto de saúde 42; 9; 23
+Ciclovia 43; 3; 20
+Hospital regional 44; 6; 18
+Praça pública 45; 8; 6
+Rede de saneamento 46; 15; 13
+Biblioteca 47; 9; 30
+Pavimentação de rua 48; 18; 8
+Centro cultural 49; 11; 27
+Parque ecológico 50; 2; 8
+UPA 51; 2; 26
+Creche municipal 52; 11; 13
+Iluminação pública 53; 9; 3
+Ponte 54; 7; 30
+Viaduto 55; 19; 29
+Terminal de ônibus 56; 11; 7
+Ginásio esportivo 57; 16; 13
+Pista de skate 58; 15; 5
+Horta comunitária 59; 9; 5
+Abrigo municipal 60; 8; 24
+Escola técnica 61; 18; 18
+Centro de triagem 62; 9; 24
+Reforma de calçadas 63; 19; 14
+Cineteca 64; 19; 13
+Museu histórico 65; 12; 8
+Laboratório público 66; 5; 17
+Sede administrativa 67; 16; 3
+Aterro sanitário 68; 2; 28
+Estação de metrô 69; 4; 5
+Corredor de ônibus 70; 6; 26
+Rede elétrica 71; 14; 20
+Subestação 72; 3; 13
+Central de água 73; 13; 20
+Estação de tratamento 74; 15; 17
+Telecentro 75; 9; 18
+Quadra poliesportiva 76; 1; 22
+Parque infantil 77; 4; 22
+Feira livre coberta 78; 18; 25
+Mercado popular 79; 9; 25
+Centro de saúde 80; 11; 4
+Reforma de escola 81; 10; 14
+Posto de saúde 82; 6; 15
+Ciclovia 83; 1; 24
+Hospital regional 84; 9; 17
+Praça pública 85; 6; 17
+Rede de saneamento 86; 4; 28
+Biblioteca 87; 10; 27
+Pavimentação de rua 88; 17; 20
+Centro cultural 89; 7; 5
+Parque ecológico 90; 12; 25
+UPA 91; 6; 18
+Creche municipal 92; 17; 30
+Iluminação pública 93; 1; 20
+Ponte 94; 11; 16
+Viaduto 95; 1; 4
+Terminal de ônibus 96; 12; 29
+Ginásio esportivo 97; 10; 8
+Pista de skate 98; 2; 8
+Horta comunitária 99; 19; 3
+Abrigo municipal 100; 3; 24
