@@ -163,5 +163,3 @@ O `main` recebe dois argumentos via terminal (`args[0]` = arquivo, `args[1]` = o
 | `projetos_10.txt`  | 10       | 10                 |
 | `projetos_100.txt` | 100      | 50                 |
 | `projetos_1000.txt`| 1000     | 100                |
-
-Os arquivos de 100 e 1000 entradas foram gerados com semente fixa (`seed=42`), garantindo resultados reproduzíveis entre execuções para fins de análise de tempo.
